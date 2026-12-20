@@ -1,0 +1,242 @@
+[
+  {
+    "derivacion_id": "DER-004",
+    "especialidad": "Traumatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-006",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-007",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-014",
+    "especialidad": "Dermatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-015",
+    "especialidad": "Traumatología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-018",
+    "especialidad": "Otra",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-021",
+    "especialidad": "Salud mental",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-024",
+    "especialidad": "Traumatología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-027",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-028",
+    "especialidad": "Salud mental",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-033",
+    "especialidad": "Dermatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-036",
+    "especialidad": "Otra",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-038",
+    "especialidad": "Otra",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-040",
+    "especialidad": "Cardiología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-042",
+    "especialidad": "Dermatología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-046",
+    "especialidad": "Cardiología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-047",
+    "especialidad": "Dermatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-050",
+    "especialidad": "Salud mental",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-052",
+    "especialidad": "Otra",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-057",
+    "especialidad": "Cardiología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-058",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-059",
+    "especialidad": "Cardiología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-060",
+    "especialidad": "Dermatología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-065",
+    "especialidad": "Traumatología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-074",
+    "especialidad": "Traumatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-081",
+    "especialidad": "Traumatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-082",
+    "especialidad": "Cardiología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-085",
+    "especialidad": "Salud mental",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-087",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-089",
+    "especialidad": "Traumatología",
+    "urgencia": "Urgente",
+    "senal_de_alarma": "si"
+  },
+  {
+    "derivacion_id": "DER-096",
+    "especialidad": "Traumatología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-100",
+    "especialidad": "Cardiología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-103",
+    "especialidad": "Salud mental",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-106",
+    "especialidad": "Cardiología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-109",
+    "especialidad": "Dermatología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-113",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-114",
+    "especialidad": "Otra",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-117",
+    "especialidad": "Gastroenterología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-119",
+    "especialidad": "Traumatología",
+    "urgencia": "Regular",
+    "senal_de_alarma": "no"
+  },
+  {
+    "derivacion_id": "DER-120",
+    "especialidad": "Cardiología",
+    "urgencia": "Preferente",
+    "senal_de_alarma": "no"
+  }
+]

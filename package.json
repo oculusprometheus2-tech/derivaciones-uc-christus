@@ -1,0 +1,36 @@
+{
+  "name": "uc-christus-derivaciones-ia",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Componente de clasificación y priorización de derivaciones con privacidad por diseño, evaluación reproducible y interfaz web para revisión humana.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "datos": "tsx scripts/generar-datos.ts",
+    "evaluar": "tsx scripts/evaluar.ts",
+    "medicos": "tsx scripts/generar-medicos.ts",
+    "verificar": "npm run datos && npm run evaluar && npm run lint && node --import tsx --test tests/*.test.ts && npm run build",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

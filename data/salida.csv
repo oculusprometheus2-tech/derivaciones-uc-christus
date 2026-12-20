@@ -1,0 +1,41 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-004,Traumatología,Regular,«Control posoperatorio de rodilla»: sin señales de alarma; control programado.,0.98
+DER-006,Gastroenterología,Urgente,«Vómitos con sangre»: señal de alarma; priorizar atención inmediata.,0.98
+DER-007,Gastroenterología,Preferente,«Dificultad progresiva para tragar»: cuadro persistente; derivar a gastroenterología en plazo corto.,0.98
+DER-014,Dermatología,Regular,«Verrugas en las manos»: sin señales de alarma; control programado.,0.98
+DER-015,Traumatología,Urgente,«Fractura expuesta»: señal de alarma; priorizar atención inmediata.,0.98
+DER-018,Otra,Regular,«rinitis alérgica estacional»: sin señales de alarma; control programado.,0.98
+DER-021,Salud mental,Regular,«Control de depresión estable»: sin señales de alarma; control programado.,0.98
+DER-024,Traumatología,Preferente,«bloqueo al caminar»: cuadro persistente; derivar a traumatología en plazo corto.,0.98
+DER-027,Gastroenterología,Urgente,«Deposiciones negras»: señal de alarma; priorizar atención inmediata.,0.98
+DER-028,Salud mental,Regular,«Estrés laboral leve»: sin señales de alarma; control programado.,0.98
+DER-033,Dermatología,Regular,«Control de dermatitis atópica estable»: sin señales de alarma; control programado.,0.98
+DER-036,Otra,Preferente,«derivar a endocrinología»: cuadro persistente; derivar a otra en plazo corto.,0.98
+DER-038,Otra,Preferente,«pérdida progresiva de la audición»: cuadro persistente; derivar a otra en plazo corto.,0.98
+DER-040,Cardiología,Urgente,«dolor torácico opresivo»: señal de alarma; priorizar atención inmediata.,0.98
+DER-042,Dermatología,Preferente,«Psoriasis extensa que no responde al tratamiento»: cuadro persistente; derivar a dermatología en plazo corto.,0.98
+DER-046,Cardiología,Preferente,«Soplo cardíaco nuevo»: cuadro persistente; derivar a cardiología en plazo corto.,0.98
+DER-047,Dermatología,Regular,«Acné leve»: sin señales de alarma; control programado.,0.98
+DER-050,Salud mental,Urgente,«ideas de quitarse la vida con un plan»: señal de alarma; priorizar atención inmediata.,0.98
+DER-052,Otra,Regular,«Control anual de colesterol elevado»: sin señales de alarma; control programado.,0.98
+DER-057,Cardiología,Regular,«control de rutina por antecedente familiar»: sin señales de alarma; control programado.,0.98
+DER-058,Gastroenterología,Revisión humana,«Reflujo ocasional que mejora con la dieta»: señales ambiguas; requiere criterio humano.,0.86
+DER-059,Cardiología,Regular,«hipertensión bien controlada»: sin señales de alarma; control programado.,0.98
+DER-060,Dermatología,Urgente,«Erupción extensa»: señal de alarma; priorizar atención inmediata.,0.98
+DER-065,Traumatología,Preferente,«Dolor de hombro persistente»: cuadro persistente; derivar a traumatología en plazo corto.,0.98
+DER-074,Traumatología,Regular,«Dolor de talón al caminar desde hace meses»: sin señales de alarma; control programado.,0.98
+DER-081,Traumatología,Regular,«Molestia leve de codo»: sin señales de alarma; control programado.,0.98
+DER-082,Cardiología,Urgente,«Desmayo súbito»: señal de alarma; priorizar atención inmediata.,0.98
+DER-085,Salud mental,Preferente,«Crisis de angustia cada semana»: cuadro persistente; derivar a salud mental en plazo corto.,0.98
+DER-087,Gastroenterología,Revisión humana,«Dolor abdominal recurrente»: señales ambiguas; requiere criterio humano.,0.97
+DER-089,Traumatología,Urgente,«pérdida de fuerza»: señal de alarma; priorizar atención inmediata.,0.98
+DER-096,Traumatología,Preferente,«Dolor lumbar con irradiación»: cuadro persistente; derivar a traumatología en plazo corto.,0.98
+DER-100,Cardiología,Preferente,«palpitaciones frecuentes»: cuadro persistente; derivar a cardiología en plazo corto.,0.98
+DER-103,Salud mental,Revisión humana,«Ánimo bajo y poco sueño»: señales ambiguas; requiere criterio humano.,0.97
+DER-106,Cardiología,Regular,«certificado de aptitud»: sin señales de alarma; control programado.,0.98
+DER-109,Dermatología,Preferente,«Lunar que cambió de color y de bordes»: cuadro persistente; derivar a dermatología en plazo corto.,0.98
+DER-113,Gastroenterología,Regular,«colonoscopía de tamizaje»: sin señales de alarma; control programado.,0.98
+DER-114,Otra,Regular,«miopía»: sin señales de alarma; control programado.,0.98
+DER-117,Gastroenterología,Regular,«Control de colon irritable estable»: sin señales de alarma; control programado.,0.98
+DER-119,Traumatología,Regular,«Esguince de tobillo hace dos semanas»: sin señales de alarma; control programado.,0.98
+DER-120,Cardiología,Preferente,«Hipertensión que no baja con dos fármacos»: cuadro persistente; derivar a cardiología en plazo corto.,0.98

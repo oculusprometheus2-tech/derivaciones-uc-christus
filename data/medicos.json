@@ -1,0 +1,56 @@
+[
+  {
+    "id": "med-cardiologia",
+    "usuario": "cristina.herrera",
+    "nombre": "Dra. Cristina Herrera",
+    "especialidad": "Cardiología",
+    "rol": "Médica evaluadora",
+    "salt": "3e1428f8c67dc7e5f2fd0a3d6e449b5d",
+    "hash": "scrypt$3e1428f8c67dc7e5f2fd0a3d6e449b5d$efcae85554d1fe8ca1a2d97e66318db1e99349367ea761330d46ce568a83d259"
+  },
+  {
+    "id": "med-traumatologia",
+    "usuario": "andres.vidal",
+    "nombre": "Dr. Andrés Vidal",
+    "especialidad": "Traumatología",
+    "rol": "Médico evaluador",
+    "salt": "e6121050ba4a0b057f91ff4566e23f2f",
+    "hash": "scrypt$e6121050ba4a0b057f91ff4566e23f2f$36d7c16511a96ffe2de5d13a9a09214ab2cd3144e47a6b8dac0b8b798621c92d"
+  },
+  {
+    "id": "med-dermatologia",
+    "usuario": "paula.rios",
+    "nombre": "Dra. Paula Ríos",
+    "especialidad": "Dermatología",
+    "rol": "Médica evaluadora",
+    "salt": "51262ac63380a54d78d58b0d53bd62c4",
+    "hash": "scrypt$51262ac63380a54d78d58b0d53bd62c4$ffe5b8efd67e92cc95e44785463955766c6d0e276746479228d3615ef8afb415"
+  },
+  {
+    "id": "med-gastroenterologia",
+    "usuario": "mateo.fuentes",
+    "nombre": "Dr. Mateo Fuentes",
+    "especialidad": "Gastroenterología",
+    "rol": "Médico evaluador",
+    "salt": "e255f86bc4ff0ce048d4eff26c593780",
+    "hash": "scrypt$e255f86bc4ff0ce048d4eff26c593780$6575af615ee690a58a3e267143623ecfd9a0521ec91fa9bcf800e22a839a0b6b"
+  },
+  {
+    "id": "med-salud-mental",
+    "usuario": "fernanda.soto",
+    "nombre": "Dra. Fernanda Soto",
+    "especialidad": "Salud mental",
+    "rol": "Médica evaluadora",
+    "salt": "b20055508632bf0c1f81860ceb05f250",
+    "hash": "scrypt$b20055508632bf0c1f81860ceb05f250$d97d06d8c63fd2ccd157acc8444f7dafc15c36760aca1e4a8487c3565d8b8723"
+  },
+  {
+    "id": "med-otra",
+    "usuario": "ignacio.campos",
+    "nombre": "Dr. Ignacio Campos",
+    "especialidad": "Otra",
+    "rol": "Médico evaluador",
+    "salt": "392e07ff717bf26efe2debaad06beb8f",
+    "hash": "scrypt$392e07ff717bf26efe2debaad06beb8f$d73d9290dc77eca429f86fcb5403c56614ad6402cb9dc2c6f021858b5c9e17a3"
+  }
+]

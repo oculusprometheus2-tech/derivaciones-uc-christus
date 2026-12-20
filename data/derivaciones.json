@@ -1,0 +1,602 @@
+[
+  {
+    "derivacion_id": "DER-001",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada completa. Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-002",
+    "texto": "Derivación desde atención primaria. Evaluación de rinitis alérgica estacional; derivar a inmunología. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-003",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño. Se solicita evaluación por el especialista según los criterios de la red. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-004",
+    "texto": "Derivación desde atención primaria. Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa. No tiene alergias conocidas a medicamentos. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-005",
+    "texto": "Derivación desde atención primaria. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa. Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. Se conversó con la persona y acepta la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-006",
+    "texto": "Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se solicita evaluación por el especialista según los criterios de la red. Toma sus medicamentos habituales según indicación y asiste a sus controles. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-007",
+    "texto": "Derivación desde atención primaria. Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. La persona prefiere ser contactada por el centro para coordinar la hora. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se conversó con la persona y acepta la derivación. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-008",
+    "texto": "Derivación desde atención primaria. Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Se conversó con la persona y acepta la derivación. Se solicita evaluación por el especialista según los criterios de la red. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-009",
+    "texto": "Derivación desde atención primaria. Verrugas en las manos, sin dolor ni sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-010",
+    "texto": "Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-011",
+    "texto": "Derivación desde atención primaria. Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar. Se registran peso y talla en la ficha del centro. Se conversó con la persona y acepta la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-012",
+    "texto": "Derivación desde atención primaria. Paciente en control en el centro de salud familiar desde hace varios años. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Control de depresión estable con tratamiento, sin cambios recientes. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-013",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se conversó con la persona y acepta la derivación. Solicita certificado de aptitud para actividad física, sin síntomas. Vive con su familia y trabaja en jornada completa. Toma sus medicamentos habituales según indicación y asiste a sus controles. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-014",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se conversó con la persona y acepta la derivación. Verrugas en las manos, sin dolor ni sangrado. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente Catalina Muñoz Ortiz, teléfono +56 9 5550 1506.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-015",
+    "texto": "Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Vive con su familia y trabaja en jornada completa. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años. Se registran peso y talla en la ficha del centro. RUT 11.056.776-7.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-016",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. La persona prefiere ser contactada por el centro para coordinar la hora. Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología. Se conversó con la persona y acepta la derivación. Se solicita evaluación por el especialista según los criterios de la red. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-017",
+    "texto": "Derivación desde atención primaria. Control de depresión estable con tratamiento, sin cambios recientes. La persona prefiere ser contactada por el centro para coordinar la hora. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años. Se conversó con la persona y acepta la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-018",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Evaluación de rinitis alérgica estacional; derivar a inmunología. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se conversó con la persona y acepta la derivación. RUT 17.280.963-7.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-019",
+    "texto": "Derivación desde atención primaria. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Control de dermatitis atópica estable con crema, sin brotes recientes. No tiene alergias conocidas a medicamentos. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-020",
+    "texto": "Derivación desde atención primaria. Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología. Se conversó con la persona y acepta la derivación. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-021",
+    "texto": "Derivación desde atención primaria. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años. Control de depresión estable con tratamiento, sin cambios recientes. Vive con su familia y trabaja en jornada completa. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-022",
+    "texto": "Derivación desde atención primaria. Paciente en control en el centro de salud familiar desde hace varios años. Toma sus medicamentos habituales según indicación y asiste a sus controles. Acné leve; quiere evaluar tratamiento. No tiene alergias conocidas a medicamentos. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-023",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa. Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-024",
+    "texto": "Derivación desde atención primaria. Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Toma sus medicamentos habituales según indicación y asiste a sus controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-025",
+    "texto": "Derivación desde atención primaria. Control de colon irritable estable, sin sangrado. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se solicita evaluación por el especialista según los criterios de la red.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-026",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada completa. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-027",
+    "texto": "Derivación desde atención primaria. Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-028",
+    "texto": "Derivación desde atención primaria. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño. Se conversó con la persona y acepta la derivación. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación. La persona prefiere ser contactada por el centro para coordinar la hora. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-029",
+    "texto": "Derivación desde atención primaria. Paciente en control en el centro de salud familiar desde hace varios años. Se solicita evaluación por el especialista según los criterios de la red. Control de colon irritable estable, sin sangrado. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-030",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se solicita evaluación por el especialista según los criterios de la red. Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Paciente en control en el centro de salud familiar desde hace varios años. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-031",
+    "texto": "Derivación desde atención primaria. Crisis de angustia cada semana con temor a salir de casa. La persona prefiere ser contactada por el centro para coordinar la hora. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se solicita evaluación por el especialista según los criterios de la red. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-032",
+    "texto": "Derivación desde atención primaria. Se entregaron indicaciones generales y se explicó el motivo de la derivación. No tiene alergias conocidas a medicamentos. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño. Paciente en control en el centro de salud familiar desde hace varios años. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-033",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Toma sus medicamentos habituales según indicación y asiste a sus controles. Control de dermatitis atópica estable con crema, sin brotes recientes. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-034",
+    "texto": "Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. La persona prefiere ser contactada por el centro para coordinar la hora. Se registran peso y talla en la ficha del centro. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-035",
+    "texto": "Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años. Se conversó con la persona y acepta la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-036",
+    "texto": "Derivación desde atención primaria. Se solicita evaluación por el especialista según los criterios de la red. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Vive con su familia y trabaja en jornada completa. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Escribir a isidora.93@correo-ficticio.cl.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-037",
+    "texto": "Derivación desde atención primaria. Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco. La persona prefiere ser contactada por el centro para coordinar la hora. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-038",
+    "texto": "Derivación desde atención primaria. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se conversó con la persona y acepta la derivación. Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-039",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-040",
+    "texto": "Derivación desde atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-041",
+    "texto": "Derivación desde atención primaria. Toma sus medicamentos habituales según indicación y asiste a sus controles. No tiene alergias conocidas a medicamentos. Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad. La persona prefiere ser contactada por el centro para coordinar la hora. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-042",
+    "texto": "Derivación desde atención primaria. Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Vive con su familia y trabaja en jornada completa. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Paciente Valentina Soto Rivas, teléfono +56 9 5550 2478.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-043",
+    "texto": "Derivación desde atención primaria. Se conversó con la persona y acepta la derivación. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-044",
+    "texto": "Derivación desde atención primaria. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Se solicita evaluación por el especialista según los criterios de la red. Vive con su familia y trabaja en jornada completa. Se conversó con la persona y acepta la derivación.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-045",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se conversó con la persona y acepta la derivación. Consulta por miopía y control de la vista; derivar a oftalmología. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-046",
+    "texto": "Derivación desde atención primaria. Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se conversó con la persona y acepta la derivación. Paciente en control en el centro de salud familiar desde hace varios años. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-047",
+    "texto": "Derivación desde atención primaria. Acné leve; quiere evaluar tratamiento. Vive con su familia y trabaja en jornada completa. No tiene alergias conocidas a medicamentos. La persona prefiere ser contactada por el centro para coordinar la hora. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-048",
+    "texto": "Derivación desde atención primaria. Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación. No tiene alergias conocidas a medicamentos. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-049",
+    "texto": "Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza. La persona prefiere ser contactada por el centro para coordinar la hora. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se conversó con la persona y acepta la derivación.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-050",
+    "texto": "Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Vive con su familia y trabaja en jornada completa. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-051",
+    "texto": "Derivación desde atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en tres meses, sin sangrado. Se registran peso y talla en la ficha del centro. No tiene alergias conocidas a medicamentos. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-052",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente en control en el centro de salud familiar desde hace varios años. Control anual de colesterol elevado, sin síntomas; derivar a medicina interna. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-053",
+    "texto": "Derivación desde atención primaria. Se registran peso y talla en la ficha del centro. No tiene alergias conocidas a medicamentos. Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. Se conversó con la persona y acepta la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-054",
+    "texto": "Derivación desde atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-055",
+    "texto": "Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza. Se conversó con la persona y acepta la derivación. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa. Paciente en control en el centro de salud familiar desde hace varios años. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-056",
+    "texto": "Derivación desde atención primaria. Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-057",
+    "texto": "Derivación desde atención primaria. Vive con su familia y trabaja en jornada completa. Toma sus medicamentos habituales según indicación y asiste a sus controles. Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar. La persona prefiere ser contactada por el centro para coordinar la hora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-058",
+    "texto": "Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los criterios de la red.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-059",
+    "texto": "Derivación desde atención primaria. Se conversó con la persona y acepta la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Se registran peso y talla en la ficha del centro. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-060",
+    "texto": "Derivación desde atención primaria. Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-061",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Se conversó con la persona y acepta la derivación. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-062",
+    "texto": "Derivación desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con reposo. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente en control en el centro de salud familiar desde hace varios años. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-063",
+    "texto": "Derivación desde atención primaria. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años. Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Se conversó con la persona y acepta la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-064",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. La persona prefiere ser contactada por el centro para coordinar la hora. Solicita certificado de aptitud para actividad física, sin síntomas. Se conversó con la persona y acepta la derivación. Paciente en control en el centro de salud familiar desde hace varios años. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-065",
+    "texto": "Derivación desde atención primaria. Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-066",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada completa. Crisis de angustia cada semana con temor a salir de casa. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-067",
+    "texto": "Derivación desde atención primaria. Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se registran peso y talla en la ficha del centro. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se solicita evaluación por el especialista según los criterios de la red.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-068",
+    "texto": "Derivación desde atención primaria. Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora. No tiene alergias conocidas a medicamentos. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-069",
+    "texto": "Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se solicita evaluación por el especialista según los criterios de la red.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-070",
+    "texto": "Derivación desde atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Paciente en control en el centro de salud familiar desde hace varios años. No tiene alergias conocidas a medicamentos. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-071",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se solicita evaluación por el especialista según los criterios de la red. Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-072",
+    "texto": "Derivación desde atención primaria. Control de dermatitis atópica estable con crema, sin brotes recientes. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se registran peso y talla en la ficha del centro. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-073",
+    "texto": "Derivación desde atención primaria. Se conversó con la persona y acepta la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Evaluación de rinitis alérgica estacional; derivar a inmunología. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora. Se solicita evaluación por el especialista según los criterios de la red.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-074",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-075",
+    "texto": "Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-076",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Paciente en control en el centro de salud familiar desde hace varios años. Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco. Se solicita evaluación por el especialista según los criterios de la red. Vive con su familia y trabaja en jornada completa. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-077",
+    "texto": "Derivación desde atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-078",
+    "texto": "Derivación desde atención primaria. Se entregaron indicaciones generales y se explicó el motivo de la derivación. No tiene alergias conocidas a medicamentos. Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-079",
+    "texto": "Derivación desde atención primaria. Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. No tiene alergias conocidas a medicamentos. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-080",
+    "texto": "Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-081",
+    "texto": "Derivación desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con reposo. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se registran peso y talla en la ficha del centro. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-082",
+    "texto": "Derivación desde atención primaria. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace un año. Toma sus medicamentos habituales según indicación y asiste a sus controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-083",
+    "texto": "Derivación desde atención primaria. Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad. Se registran peso y talla en la ficha del centro. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se conversó con la persona y acepta la derivación. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-084",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Toma sus medicamentos habituales según indicación y asiste a sus controles. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-085",
+    "texto": "Derivación desde atención primaria. Crisis de angustia cada semana con temor a salir de casa. Se conversó con la persona y acepta la derivación. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-086",
+    "texto": "Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. Toma sus medicamentos habituales según indicación y asiste a sus controles. No tiene alergias conocidas a medicamentos. Paciente en control en el centro de salud familiar desde hace varios años. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-087",
+    "texto": "Derivación desde atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se solicita evaluación por el especialista según los criterios de la red. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-088",
+    "texto": "Derivación desde atención primaria. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años. Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-089",
+    "texto": "Derivación desde atención primaria. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Se registran peso y talla en la ficha del centro. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Vive con su familia y trabaja en jornada completa. La persona prefiere ser contactada por el centro para coordinar la hora. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-090",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Toma sus medicamentos habituales según indicación y asiste a sus controles. Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Paciente en control en el centro de salud familiar desde hace varios años. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-091",
+    "texto": "Derivación desde atención primaria. Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se conversó con la persona y acepta la derivación. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-092",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Se conversó con la persona y acepta la derivación. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-093",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-094",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. Verrugas en las manos, sin dolor ni sangrado. Se registran peso y talla en la ficha del centro. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-095",
+    "texto": "Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se conversó con la persona y acepta la derivación. Paciente en control en el centro de salud familiar desde hace varios años. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-096",
+    "texto": "Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. No tiene alergias conocidas a medicamentos. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Escribir a tomas.92@correo-ficticio.cl.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-097",
+    "texto": "Derivación desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con reposo. Vive con su familia y trabaja en jornada completa. Se solicita evaluación por el especialista según los criterios de la red. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-098",
+    "texto": "Derivación desde atención primaria. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "0-17"
+  },
+  {
+    "derivacion_id": "DER-099",
+    "texto": "Derivación desde atención primaria. Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-100",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se registran peso y talla en la ficha del centro. Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Contacto del paciente: +56 9 5550 3612.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-101",
+    "texto": "Derivación desde atención primaria. Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se solicita evaluación por el especialista según los criterios de la red. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-102",
+    "texto": "Derivación desde atención primaria. Control anual de colesterol elevado, sin síntomas; derivar a medicina interna. La persona prefiere ser contactada por el centro para coordinar la hora. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-103",
+    "texto": "Derivación desde atención primaria. Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Se solicita evaluación por el especialista según los criterios de la red. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Contacto del paciente: +56 9 5550 1847.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-104",
+    "texto": "Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Paciente en control en el centro de salud familiar desde hace varios años. Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Se solicita evaluación por el especialista según los criterios de la red. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-105",
+    "texto": "Derivación desde atención primaria. Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. No tiene alergias conocidas a medicamentos.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-106",
+    "texto": "Derivación desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-107",
+    "texto": "Derivación desde atención primaria. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se solicita evaluación por el especialista según los criterios de la red. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-108",
+    "texto": "Derivación desde atención primaria. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Acné leve; quiere evaluar tratamiento. Se conversó con la persona y acepta la derivación. Vive con su familia y trabaja en jornada completa. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-109",
+    "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-110",
+    "texto": "Derivación desde atención primaria. Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se conversó con la persona y acepta la derivación. La persona prefiere ser contactada por el centro para coordinar la hora. Vive con su familia y trabaja en jornada completa.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-111",
+    "texto": "Derivación desde atención primaria. Consulta por miopía y control de la vista; derivar a oftalmología. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. La persona prefiere ser contactada por el centro para coordinar la hora. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa. Se registran peso y talla en la ficha del centro.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-112",
+    "texto": "Derivación desde atención primaria. Control anual de colesterol elevado, sin síntomas; derivar a medicina interna. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-113",
+    "texto": "Derivación desde atención primaria. Se conversó con la persona y acepta la derivación. Se solicita evaluación por el especialista según los criterios de la red. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-114",
+    "texto": "Derivación desde atención primaria. Consulta por miopía y control de la vista; derivar a oftalmología. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Se registran peso y talla en la ficha del centro. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada completa. Contacto del paciente: +56 9 5550 3295.",
+    "edad_rango": "18-39"
+  },
+  {
+    "derivacion_id": "DER-115",
+    "texto": "Derivación desde atención primaria. Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles. Se solicita evaluación por el especialista según los criterios de la red. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada completa. Se conversó con la persona y acepta la derivación.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-116",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. La persona prefiere ser contactada por el centro para coordinar la hora.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-117",
+    "texto": "Derivación desde atención primaria. Paciente en control en el centro de salud familiar desde hace varios años. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Control de colon irritable estable, sin sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-118",
+    "texto": "Derivación desde atención primaria. Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. No tiene alergias conocidas a medicamentos. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "40-64"
+  },
+  {
+    "derivacion_id": "DER-119",
+    "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se conversó con la persona y acepta la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Escribir a benjamin.65@correo-ficticio.cl.",
+    "edad_rango": "65+"
+  },
+  {
+    "derivacion_id": "DER-120",
+    "texto": "Derivación desde atención primaria. Vive con su familia y trabaja en jornada completa. Se conversó con la persona y acepta la derivación. Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años.",
+    "edad_rango": "65+"
+  }
+]

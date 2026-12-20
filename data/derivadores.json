@@ -1,0 +1,12 @@
+[
+  { "id": "der-01", "nombre": "Dra. Maureen Salazar", "cargo": "Médica de atención primaria", "centro": "CESFAM Central" },
+  { "id": "der-02", "nombre": "Dr. Héctor Valenzuela", "cargo": "Médico de atención primaria", "centro": "CESFAM Central" },
+  { "id": "der-03", "nombre": "Dra. Antonella Riquelme", "cargo": "Médica de atención primaria", "centro": "CESFAM Norte" },
+  { "id": "der-04", "nombre": "Dr. Rodrigo Larenas", "cargo": "Médico de atención primaria", "centro": "CESFAM Norte" },
+  { "id": "der-05", "nombre": "Dra. Javiera Mena", "cargo": "Médica de atención primaria", "centro": "CESFAM Sur" },
+  { "id": "der-06", "nombre": "Dr. Cristóbal Araya", "cargo": "Médico de atención primaria", "centro": "CESFAM Sur" },
+  { "id": "der-07", "nombre": "Dra. Bárbara Orellana", "cargo": "Médica de atención primaria", "centro": "CESFAM Poniente" },
+  { "id": "der-08", "nombre": "Dr. Sebastián Tapia", "cargo": "Médico de atención primaria", "centro": "CESFAM Poniente" },
+  { "id": "der-09", "nombre": "Dra. Natalia Vargas", "cargo": "Médica de atención primaria", "centro": "CESFAM Oriente" },
+  { "id": "der-10", "nombre": "Dr. Mauricio Beltrán", "cargo": "Médico de atención primaria", "centro": "CESFAM Oriente" }
+]
